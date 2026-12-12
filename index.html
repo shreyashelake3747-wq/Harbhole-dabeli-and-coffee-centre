@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harbhole Dabeli & Coffee Centre</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+
+<a class="brand" href="#home">
+<span class="logo">ह</span>
+<span>HARBHOLE
+<small>DABELI & COFFEE CENTRE</small>
+</span>
+</a>
+
+<button class="toggle"
+onclick="document.querySelector('nav').classList.toggle('open')">
+☰
+</button>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#services">Facilities</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="call" href="tel:08830470890">
+☎ Call to Order
+</a>
+
+</div>
+</header>
+
+<main>
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+<div class="hero-in">
+
+<div class="eyebrow">
+Fresh • Tasty • Pure Veg
+</div>
+
+<h1>
+Big flavours.<br>
+<em>Happy little breaks.</em>
+</h1>
+
+<p>
+Welcome to Harbhole Dabeli & Coffee Centre —
+your neighbourhood spot for flavour-packed dabeli,
+refreshing coffee, creamy milkshakes and delicious quick bites.
+</p>
+
+<div class="actions">
+
+<a class="btn" href="#menu">
+Explore Menu ↓
+</a>
+
+<a class="btn ghost"
+target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=V59R%2BC2J%2C+Pokhale%2C+Fhata+Road%2C+Warana%2C+Kodoli%2C+Maharashtra+416114">
+Get Directions ↗
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES INTRO -->
+
+<div class="intro wrap">
+
+<article>
+<span>🥡</span>
+<b>Takeaway</b>
+<small>Pick up your favourites</small>
+</article>
+
+<article>
+<span>🛵</span>
+<b>Delivery</b>
+<small>Enjoy at home</small>
+</article>
+
+<article>
+<span>🪑</span>
+<b>Dine-in</b>
+<small>Relax and enjoy</small>
+</article>
+
+<article>
+<span>🌿</span>
+<b>100% Vegetarian</b>
+<small>Veg food options</small>
+</article>
+
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<div class="wrap aboutgrid">
+
+<div class="aboutpic">
+<div class="foodemoji">🥙</div>
+<div class="stamp">Made with love ❤️</div>
+</div>
+
+<div class="about">
+
+<div class="eyebrow">A little about us</div>
+
+<h2>Your favourite food break starts here.</h2>
+
+<p>
+At <b>Harbhole Dabeli & Coffee Centre</b>,
+we bring together tasty snacks, coffee and cheerful moments.
+Whether you're meeting friends, taking a study break
+or visiting with family, there's a delicious bite waiting for you.
+</p>
+
+<p>
+Casual, trendy and welcoming —
+a place for students, groups and families.
+</p>
+
+<div class="ticks">
+<span>Breakfast</span>
+<span>Good for kids</span>
+<span>Table service</span>
+<span>Vegetarian options</span>
+</div>
+
+<a class="btn" href="#contact">Visit Us</a>
+
+</div>
+</div>
+</section>
+
+<!-- RESTAURANT PHOTO -->
+
+<section class="cafe-photo" id="gallery">
+
+<div class="wrap cafe-photo-wrap">
+
+<div class="cafe-photo-copy">
+
+<div class="eyebrow">A warm place to unwind</div>
+
+<h2>Good food. Great company. Happy moments.</h2>
+
+<p>
+Take a break, catch up with friends and enjoy
+your favourite dabeli, coffee and quick bites
+in a relaxed cafe atmosphere.
+</p>
+
+<a class="btn" href="#contact">Plan Your Visit</a>
+
+</div>
+
+<img
+src="https://thumbs.dreamstime.com/b/dabeli-indian-street-food-dabeli-indian-street-food-189192292.jpg"
+alt="Harbhole cafe restaurant atmosphere with food">
+
+</div>
+</section>
+
+<!-- MENU SECTION -->
+
+<section class="menu" id="menu">
+
+<div class="wrap">
+
+<div class="head">
+
+<div class="eyebrow">Find your new favourite</div>
+
+<h2>Our Delicious Menu</h2>
+
+<p>
+From spicy dabeli to chilled coffee and loaded burgers —
+choose what makes your taste buds happy.
+</p>
+
+</div>
+
+<!-- MENU FILTERS -->
+
+<div class="filters">
+
+<button class="filter active" data-filter="all">All Items</button>
+<button class="filter" data-filter="dabeli">Dabeli</button>
+<button class="filter" data-filter="coffee">Coffee</button>
+<button class="filter" data-filter="shakes">Milkshakes</button>
+<button class="filter" data-filter="snacks">Fries & Snacks</button>
+<button class="filter" data-filter="burgers">Burgers</button>
+<button class="filter" data-filter="dessert">Mastani</button>
+
+</div>
+
+<div class="menu-grid">
+
+<!-- DABELI -->
+
+<article class="menu-card" data-cat="dabeli">
+
+<div class="menu-title">
+<span class="ico">🥙</span>
+<h3>Dabeli Specials</h3>
+</div>
+
+<div class="dish"><span>Classic Dabeli</span><span class="price">₹20–₹30</span></div>
+<div class="dish"><span>Cheese Dabeli</span><span class="price">₹30–₹40</span></div>
+<div class="dish"><span>Jain Dabeli</span><span class="price">₹20–₹30</span></div>
+<div class="dish"><span>Jain Cheese Dabeli</span><span class="price">₹35–₹40</span></div>
+<div class="dish"><span>Chocolate Dabeli</span><span class="price">₹30–₹40</span></div>
+<div class="dish"><span>Sweet Corn Dabeli</span><span class="price">₹30–₹40</span></div>
+<div class="dish"><span>Paneer Dabeli</span><span class="price">₹30–₹40</span></div>
+
+</article>
+
+<!-- COFFEE -->
+
+<article class="menu-card" data-cat="coffee">
+
+<div class="menu-title">
+<span class="ico">☕</span>
+<h3>Hot Coffee</h3>
+</div>
+
+<div class="dish"><span>Hot Coffee</span><span class="price">₹20</span></div>
+<div class="dish"><span>Hot Chocolate</span><span class="price">₹30</span></div>
+<div class="dish"><span>Hot Coffee + Chocolate</span><span class="price">₹30</span></div>
+
+<div class="menu-title" style="margin-top:19px">
+<span class="ico">🧊</span>
+<h3>Cold Coffee</h3>
+</div>
+
+<div class="dish"><span>Chocolate Cold Coffee</span><span class="price">₹40</span></div>
+<div class="dish"><span>Cold Coffee + Ice Cream</span><span class="price">₹50</span></div>
+<div class="dish"><span>Cold Coffee + Ice Cream + Chocolate</span><span class="price">₹60</span></div>
+
+</article>
+
+<!-- COLD BEVERAGES -->
+
+<article class="menu-card" data-cat="coffee">
+
+<div class="menu-title">
+<span class="ico">🥤</span>
+<h3>Cold Beverages</h3>
+</div>
+
+<div class="dish"><span>Chocolate Cold-B</span><span class="price">₹50</span></div>
+<div class="dish"><span>Vanilla Cold-B</span><span class="price">₹60</span></div>
+
+</article>
+
+<!-- MILKSHAKES -->
+
+<article class="menu-card" data-cat="shakes">
+
+<div class="menu-title">
+<span class="ico">🍓</span>
+<h3>Milkshakes</h3>
+</div>
+
+<div class="dish"><span>Apple / Butterscotch</span><span class="price">₹40 / ₹50</span></div>
+<div class="dish"><span>Apple Milkshake + Ice Cream</span><span class="price">₹60</span></div>
+<div class="dish"><span>Mango Milkshake</span><span class="price">₹40 / ₹50</span></div>
+<div class="dish"><span>Mango + Ice Cream</span><span class="price">₹60</span></div>
+<div class="dish"><span>Strawberry Milkshake</span><span class="price">₹40 / ₹50</span></div>
+<div class="dish"><span>Sitaphal Milkshake</span><span class="price">₹40 / ₹50</span></div>
+<div class="dish"><span>Oreo / KitKat Milkshake</span><span class="price">₹40–₹70</span></div>
+
+</article>
+
+<!-- FRIES -->
+
+<article class="menu-card" data-cat="snacks">
+
+<div class="menu-title">
+<span class="ico">🍟</span>
+<h3>French Fries</h3>
+</div>
+
+<div class="dish"><span>French Fries</span><span class="price">₹40</span></div>
+<div class="dish"><span>Cheese French Fries</span><span class="price">₹60</span></div>
+<div class="dish"><span>Masala French Fries</span><span class="price">₹50</span></div>
+<div class="dish"><span>Peri Peri French Fries</span><span class="price">₹60</span></div>
+<div class="dish"><span>Harbhole Special Fries</span><span class="price">₹60</span></div>
+
+</article>
+
+<!-- BURGERS -->
+
+<article class="menu-card" data-cat="burgers">
+
+<div class="menu-title">
+<span class="ico">🍔</span>
+<h3>Burgers</h3>
+</div>
+
+<div class="dish"><span>Aloo Tikki</span><span class="price">₹40</span></div>
+<div class="dish"><span>Aloo Tikki + Cheese</span><span class="price">₹50</span></div>
+<div class="dish"><span>Harbhole Special Aloo Tikki</span><span class="price">₹60</span></div>
+<div class="dish"><span>Cheese Burger</span><span class="price">₹50</span></div>
+<div class="dish"><span>Cheese Burger + Cheese</span><span class="price">₹60</span></div>
+<div class="dish"><span>Veg Chilli Burger</span><span class="price">₹50</span></div>
+<div class="dish"><span>Paneer Burger + Cheese</span><span class="price">₹90</span></div>
+<div class="dish"><span>Harbhole Special Paneer + Cheese</span><span class="price">₹120</span></div>
+
+</article>
+
+<!-- SNACKS -->
+
+<article class="menu-card" data-cat="snacks">
+
+<div class="menu-title">
+<span class="ico">🥔</span>
+<h3>Nuggets & Bites</h3>
+</div>
+
+<div class="dish"><span>Veggie Fingers</span><span class="price">₹50</span></div>
+<div class="dish"><span>Veg Corn Nuggets</span><span class="price">₹50</span></div>
+<div class="dish"><span>Chilli Garlic Bites</span><span class="price">₹50</span></div>
+
+</article>
+
+<!-- MASTANI -->
+
+<article class="menu-card" data-cat="dessert">
+
+<div class="menu-title">
+<span class="ico">🍨</span>
+<h3>Mastani</h3>
+</div>
+
+<div class="dish"><span>Harbhole Special Mastani</span><span class="price">₹100</span></div>
+<div class="dish"><span>Mango Mastani</span><span class="price">₹80</span></div>
+<div class="dish"><span>Butterscotch Mastani</span><span class="price">₹80</span></div>
+
+</article>
+
+</div>
+
+<p class="menu-note">
+Please confirm all menu prices with the cafe before publishing.
+</p>
+
+</div>
+</section>
+
+<!-- FACILITIES -->
+
+<section id="services">
+
+<div class="wrap">
+
+<div class="head">
+
+<div class="eyebrow">Comfort & convenience</div>
+<h2>Made for your visit</h2>
+
+<p>Enjoy a relaxed stop with friends, family or classmates.</p>
+
+</div>
+
+<div class="services">
+
+<div class="service"><span>🛵</span>Delivery available</div>
+<div class="service"><span>🥡</span>Takeaway</div>
+<div class="service"><span>🪑</span>Dine-in & table service</div>
+<div class="service"><span>🚗</span>Free parking lot</div>
+<div class="service"><span>🅿️</span>Free street parking</div>
+<div class="service"><span>📱</span>NFC mobile payments</div>
+<div class="service"><span>🚻</span>Restroom</div>
+<div class="service"><span>👨‍👩‍👧</span>Good for kids</div>
+<div class="service"><span>👥</span>Groups & students welcome</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="visit" id="contact">
+
+<div class="wrap visitgrid">
+
+<div>
+
+<div class="eyebrow">Find us in Kodoli</div>
+
+<h2>Come hungry. Leave happy.</h2>
+
+<p>
+Drop by for a tasty dabeli, a coffee break
+or your favourite quick bite.
+Call us for enquiries and orders.
+</p>
+
+<a class="btn" href="tel:08830470890">
+☎ 08830470890
+</a>
+
+</div>
+
+<div>
+
+<div class="detail">
+<b>📍 Address</b>
+
+V59R+C2J, Pokhale, Fhata Road,
+Warana, Kodoli, Maharashtra 416114
+
+<br>
+
+<a target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=V59R%2BC2J%2C+Pokhale%2C+Fhata+Road%2C+Warana%2C+Kodoli%2C+Maharashtra+416114">
+Open Google Maps ↗
+</a>
+</div>
+
+<div class="detail">
+<b>📞 Contact number</b>
+<a href="tel:08830470890">08830470890</a>
+</div>
+
+<div class="detail">
+<b>⭐ Customer reviews</b>
+205 reviews
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+
+<div class="foot">
+
+<div>
+<b>HARBHOLE DABELI & COFFEE CENTRE</b>
+<br>
+<small>Fresh bites • Coffee moments • Happy memories</small>
+</div>
+
+<small>
+© <span id="year"></span>
+Harbhole Dabeli & Coffee Centre
+</small>
+
+</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
